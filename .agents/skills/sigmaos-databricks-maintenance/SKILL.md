@@ -1,6 +1,6 @@
 ---
 name: sigmaos-databricks-maintenance
-description: Maintain SigmaOS-databricks (system): Databricks lakehouse workspace and job integration for SigmaOS
+description: "Maintain SigmaOS-databricks (system): Databricks lakehouse workspace and job integration for SigmaOS"
 ---
 
 # SigmaOS-databricks Maintenance & Parity Skill
