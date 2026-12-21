@@ -4,7 +4,7 @@ Databricks lakehouse workspace and job integration for SigmaOS
 
 ## Overview
 
-`SigmaOS-databricks` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-databricks` — Databricks lakehouse workspace and job integration for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
